@@ -26,7 +26,7 @@ export const site = {
   /** Link file CV di folder /public — kosongkan '' untuk menyembunyikan tombol */
   cvUrl: '/cv.pdf',
   /** Foto profil, mis. '/me.jpg' — kosongkan '' untuk placeholder inisial */
-  photo: '',
+  photo: '/me.jpg',
 };
 
 export const about = {
