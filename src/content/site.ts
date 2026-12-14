@@ -198,6 +198,5 @@ export const projects: Project[] = [
 export const socials = [
   { name: 'GitHub', handle: '/FawazHutomiA', url: 'https://github.com/FawazHutomiA' },
   { name: 'LinkedIn', handle: '/in/hutomi98', url: 'https://www.linkedin.com/in/hutomi98' },
-  { name: 'Website', handle: 'fawazhutomia.github.io', url: 'https://fawazhutomia.github.io' },
   { name: 'Email', handle: 'hutomifawaza@gmail.com', url: 'mailto:hutomifawaza@gmail.com' },
 ];
